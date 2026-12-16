@@ -1,0 +1,10 @@
+---
+name: ex-cpp-test
+description: "cpp — Développer une correction par les tests."
+---
+
+# cpp-test
+
+Reproduire le comportement sur un cas minimal. Écrire un test ciblé et confirmer son échec pour la raison attendue. Corriger le minimum, rejouer le test, puis les cas limites et la suite concernée. Séparer tout remaniement de la correction. Rapporter les commandes et résultats réels.
+
+Points spécifiques à vérifier selon le projet : CMakePresets, ctest et durées de vie RAII.

@@ -1,0 +1,8 @@
+{
+  "name": "evolx-codex",
+  "version": "0.1.0",
+  "description": "Planification, développement, tests et revue de code pour Codex.",
+  "license": "MIT",
+  "repository": "https://github.com/RicheliaHolding/EvolX-Codex",
+  "skills": "./skills/"
+}
