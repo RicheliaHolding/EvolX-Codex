@@ -1,6 +1,6 @@
 # EvolX-Codex
 
-Plugin communautaire pour OpenAI Codex, adapté de [ECC](https://github.com/affaan-m/ECC). La version 0.1.0 fournit **87 compétences à la demande** et **39 rôles optionnels**. Elle fonctionne sans installation de Claude Code.
+Ce plugin pour OpenAI Codex propose des compétences à la demande pour planifier une modification, corriger un bug, écrire des tests ou relire du code. Les rôles spécialisés s’installent séparément.
 
 ## Installation
 
@@ -70,4 +70,6 @@ codex plugin marketplace remove evolx
 
 ## Origine et licence
 
-Adaptation indépendante de [la révision bf100d5 d’ECC](https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f). Les rôles proviennent des fichiers de même nom dans `agents/`, après retrait du préfixe `ex_` et remplacement des traits de soulignement par des tirets. [Licence MIT et mentions des auteurs](LICENSE).
+Le projet est distribué sous [licence MIT](LICENSE). Il adapte pour Codex des contenus d’[ECC](https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f) et fonctionne sans installation de Claude Code.
+
+Les mentions d’origine accompagnent [les compétences du plugin](plugin/ECC-LICENSE.txt) et [les rôles](roles/ECC-LICENSE.txt). En cas de redistribution, joindre les licences correspondantes.
