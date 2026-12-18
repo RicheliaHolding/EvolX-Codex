@@ -1,3 +1,11 @@
+<#
+.SYNOPSIS
+Installe un rôle dans le dossier .codex/agents du projet sans écraser de fichier.
+.EXAMPLE
+./install-role.ps1 -Project C:\Projets\MonApp -Role ex_python_reviewer -WhatIf
+.NOTES
+Pour redistribuer un rôle, joindre la licence d’origine fournie dans roles/ECC-LICENSE.txt.
+#>
 [CmdletBinding(SupportsShouldProcess)]
 param(
   [Parameter(Mandatory)][string]$Project,
