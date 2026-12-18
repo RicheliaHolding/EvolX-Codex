@@ -1,7 +1,12 @@
+# Configuration locale
 .env
 .env.*
 !.env.example
+
+# Dépendances et journaux
 node_modules/
 *.log
+
+# Fichiers système
 .DS_Store
 Thumbs.db
