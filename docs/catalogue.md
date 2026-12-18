@@ -1,8 +1,10 @@
 # Catalogue 0.1.0
 
-Les compétences sont explicites. Les rôles sont optionnels. Les chemins ECC indiquent la source ou la commande dont le parcours français reprend la fonction.
+Dans Codex, saisir `$` pour sélectionner une compétence. Les [rôles optionnels](#rôles-optionnels) s’installent séparément.
 
 ## 87 compétences
+
+Chaque lien ouvre la fiche utilisée par Codex. À droite, le chemin renvoie à la fiche ou à la commande [ECC](https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f) correspondante. La mention « EvolX » désigne les parcours propres au projet. [Licence des contenus ECC](../plugin/ECC-LICENSE.txt).
 
 - [$evolx-codex:ex-accessibility](../plugin/skills/ex-accessibility/SKILL.md) — skills/accessibility/SKILL.md
 - [$evolx-codex:ex-android-clean-architecture](../plugin/skills/ex-android-clean-architecture/SKILL.md) — skills/android-clean-architecture/SKILL.md
@@ -93,6 +95,10 @@ Les compétences sont explicites. Les rôles sont optionnels. Les chemins ECC in
 - [$evolx-codex:ex-vue-review](../plugin/skills/ex-vue-review/SKILL.md) — commands/vue-review.md
 
 ## Rôles optionnels
+
+Les rôles sont adaptés des [agents ECC](https://github.com/affaan-m/ECC/tree/bf100d562a6643406a67a0ec3c63a6b68058112f/agents). Par exemple, `ex_python_reviewer` correspond à `python-reviewer.md`. Pour retrouver le fichier source, retirer le préfixe `ex_` et remplacer les traits de soulignement par des tirets.
+
+[Installer un rôle](../README.md#rôles-facultatifs) · [Licence des rôles d’origine](../roles/ECC-LICENSE.txt)
 
 - [ex_a11y_architect](../roles/ex_a11y_architect.toml)
 - [ex_code_architect](../roles/ex_code_architect.toml)
