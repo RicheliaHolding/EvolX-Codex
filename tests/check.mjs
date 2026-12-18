@@ -11,6 +11,10 @@ const market = JSON.parse(read('.agents/plugins/marketplace.json'))
 assert.equal(market.plugins[0].version, manifest.version)
 assert.equal(market.plugins[0].name, manifest.name)
 assert.equal(read('LICENSE'), read('plugin/LICENSE'))
+const eccLicense = read('plugin/ECC-LICENSE.txt')
+assert.equal(eccLicense, read('roles/ECC-LICENSE.txt'))
+assert.match(eccLicense, /^MIT License\n\nCopyright \(c\) \d{4} .+\n\nPermission is hereby granted,/)
+assert.notEqual(eccLicense, read('LICENSE'))
 const skills = readdirSync(root + 'plugin/skills')
 for (const name of skills) {
   const dir = 'plugin/skills/' + name
@@ -22,7 +26,7 @@ for (const name of skills) {
   assert.match(read(dir + '/agents/openai.yaml'), /allow_implicit_invocation: false/)
   assert.ok(read('docs/catalogue.md').includes(dir + '/SKILL.md'))
 }
-const roles = readdirSync(root + 'roles')
+const roles = readdirSync(root + 'roles').filter(file => file !== 'ECC-LICENSE.txt')
 for (const file of roles) {
   const source = read('roles/' + file)
   assert.doesNotMatch(source, /claude|hermes/i)
