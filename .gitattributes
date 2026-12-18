@@ -1,1 +1,2 @@
+# Conserver les fins de ligne LF sur toutes les plateformes, y compris Windows.
 * text=auto eol=lf
